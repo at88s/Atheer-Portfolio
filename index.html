@@ -7,54 +7,114 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <h1>Atheer Muhammad</h1>
-    <p>Full-Stack Web Developer</p>
+<header class="hero">
+    <nav>
+        <h2>Atheer.</h2>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Atheer Muhammad</span></h1>
+        <p class="role">Full-Stack Web Developer</p>
+        <p class="intro">
+            A Full-Stack Web Development graduate passionate about
+            web development, programming, and learning new technologies.
+        </p>
+        <a class="button" href="#contact">Contact Me</a>
+    </div>
 </header>
 <main>
-    <section>
+    <section id="about">
         <h2>About Me</h2>
         <p>
             I am a Full-Stack Web Development graduate from Taibah University.
-            I am interested in web development, programming, and learning new technologies.
+            I am interested in web development, programming, and creating
+            simple and user-friendly digital experiences.
         </p>
     </section>
-    <section>
+    <section id="education">
         <h2>Education</h2>
-        <p>
-            Diploma in Full-Stack Web Development<br>
-            Taibah University
-        </p>
+        <div class="card">
+            <h3>Taibah University</h3>
+            <p>Diploma in Full-Stack Web Development</p>
+        </div>
     </section>
-    <section>
+    <section id="skills">
         <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>Linux</li>
-            <li>Git & GitHub</li>
-        </ul>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
     </section>
-    <section>
-    <h2>Projects</h2>
-<div>
-    <h3>Personal Portfolio Website</h3>
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal portfolio website developed to showcase
+                my education, technical skills, and professional profile.
+            </p>
+            <p>
+                <strong>Technologies:</strong> HTML, CSS
+            </p>
+            <a class="project-link"
+               href="https://github.com/at88s/Atheer-Portfolio"
+               target="_blank">
+                View on GitHub
+            </a>
+        </div>
+   <section id="contact">
+    <h2>Contact Me</h2>
+
     <p>
-        A responsive personal portfolio website developed to showcase
-        my education, technical skills, and professional profile.
+        I’m open to new opportunities, collaborations, and professional connections.
     </p>
-    <p>
-        Technologies: HTML, CSS
-    </p>
-</div>
+
+    <div class="contact-links">
+        <a href="mailto:YOUR-EMAIL@example.com">Email Me</a>
+
+        <a href="https://github.com/at88s/Atheer-Portfolio" target="_blank">
+            GitHub
+        </a>
+
+        <a href="#" target="_blank">
+            LinkedIn
+        </a>
+    </div>
 </section>
-    <section>
         <h2>Contact</h2>
-        <p>Email: atheermu2019@gmail.com</p>
-        <p>LinkedIn: Coming Soon</p>
+        <p>
+            Email:
+            <a href="mailto:your-email@example.com">
+                your-email@example.com
+            </a>
+        </p>
+        <p>
+            LinkedIn: Coming Soon
+        </p>
     </section>
 </main>
+<footer>
+    <p>© 2026 Atheer Muhammad. All rights reserved.</p>
+</footer>
+<script>
+    const skills = document.querySelectorAll(".skill");
+
+    skills.forEach((skill) => {
+        skill.addEventListener("click", () => {
+            skill.classList.toggle("active");
+        });
+    });
+</script>
 </body>
 </html>
